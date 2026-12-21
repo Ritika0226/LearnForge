@@ -1,9 +1,7 @@
 # LearnForge – AI-Powered Learning Management & Assessment Platform
 
 LearnForge is a full-stack Learning Management System (LMS) and assessment platform built using **React, TypeScript, Express.js, and MySQL 8.0**.
-
 It enables instructors to upload PDF and DOCX study materials, generate AI-powered quiz questions, review and approve questions with verified source references, and publish timed or practice assessments for students.
-
 The platform combines **AI-assisted learning, source-grounded question generation, secure document handling, automated assessments, student analytics, and role-based access control** in one integrated application.
 
 <p align="center">
@@ -13,14 +11,20 @@ The platform combines **AI-assisted learning, source-grounded question generatio
 ---
 
 ## Demo & Project Links
+- **Demo Video:** https://github.com/user-attachments/assets/87030eb6-9395-43db-b56a-aad74f69191f
+- **Screenshots:**
+<img width="1877" height="850" alt="Screenshot 2026-12-21 231831" src="https://github.com/user-attachments/assets/b4a18d85-549e-4a3a-9acc-65e4908bb0c1" />
+<img width="1900" height="822" alt="Screenshot 2026-12-21 235954" src="https://github.com/user-attachments/assets/977ee10a-1fa6-404e-94d2-82eb670e3c60" />
 
-- **Live Demo:** Coming Soon
-- **Demo Video:** Coming Soon
-- **Screenshots:** Coming Soon
-- **GitHub Repository:** Add your repository URL
-- **License:** To Be Added
 
-> **Demo Video:** The original CapCut export (`1221 (1)(1).mp4`) is approximately 108.33 MB, exceeding GitHub's standard 100 MB per-file push limit. Upload it to YouTube as an unlisted video, Google Drive, or a GitHub Release and add the link above.
+<img width="1881" height="772" alt="Screenshot 2026-12-22 000055" src="https://github.com/user-attachments/assets/37b055c6-b744-48b7-b04e-5384321ee30d" />
+
+<img width="1885" height="765" alt="Screenshot 2026-12-22 000653" src="https://github.com/user-attachments/assets/b1677596-4661-4cfb-b3e9-193fb3464fd5" />
+<img width="1890" height="848" alt="Screenshot 2026-12-22 000738" src="https://github.com/user-attachments/assets/80fa9915-7e90-4ac0-9ee2-8704be43df6a" />
+<img width="1896" height="757" alt="Screenshot 2026-12-22 000029" src="https://github.com/user-attachments/assets/00f4ebf8-07f1-4381-af36-c536f59eb8cd" />
+<img width="1905" height="616" alt="Screenshot 2026-12-22 000721" src="https://github.com/user-attachments/assets/42360b9c-3d88-4434-bd00-01b611b1528b" />
+
+
 
 ---
 
@@ -556,11 +560,6 @@ What makes LearnForge different from a basic LMS?
 
 ---
 
-## 15. License
-
-This project currently does not include a finalized open-source license.
-
-A license file will be added after selecting the appropriate licensing terms.
 
 ---
 
