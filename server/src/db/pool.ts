@@ -18,7 +18,10 @@ export function createPool(database: string): Pool {
     dateStrings: false,
     multipleStatements: false,
     allowPublicKeyRetrieval: !env.isProd,
-    ssl: env.DB_SSL ? { minVersion: 'TLSv1.2', rejectUnauthorized: true } : undefined,
+    ssl:
+      env.DB_SSL || env.DB_HOST.includes('tidbcloud.com')
+        ? { minVersion: 'TLSv1.2', rejectUnauthorized: true }
+        : undefined,
   });
 
   // Ensure every pooled connection uses UTC (+00:00) for DB clock consistency
