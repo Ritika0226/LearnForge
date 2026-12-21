@@ -70,7 +70,7 @@ interface UserRow extends RowDataPacket {
 function setAuthCookie(res: import('express').Response, token: string): void {
   res.cookie(AUTH_COOKIE_NAME, token, {
     httpOnly: true,
-    sameSite: 'lax',
+    sameSite: env.isProd ? 'none' : 'lax',
     secure: env.isProd,
     path: '/',
     maxAge: 7 * 24 * 60 * 60 * 1000,
@@ -169,7 +169,7 @@ router.post('/login', authLimiter, validate({ body: loginSchema }), async (req, 
 router.post('/logout', (_req, res) => {
   res.clearCookie(AUTH_COOKIE_NAME, {
     httpOnly: true,
-    sameSite: 'lax',
+    sameSite: env.isProd ? 'none' : 'lax',
     secure: env.isProd,
     path: '/',
   });

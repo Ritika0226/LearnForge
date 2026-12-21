@@ -18,6 +18,10 @@ const envSchema = z.object({
   DB_PASSWORD: z.string().default(''),
   DB_NAME: z.string().default('lms_platform'),
   TEST_DB_NAME: z.string().default('lms_platform_test'),
+  DB_SSL: z
+    .string()
+    .optional()
+    .transform((v) => v === 'true' || v === '1'),
   JWT_SECRET: z.string().min(16).default('dev-only-jwt-secret-change-in-production-64chars'),
   JWT_EXPIRES_IN: z.string().default('7d'),
   BCRYPT_ROUNDS: z.coerce.number().int().min(4).max(15).default(12),
