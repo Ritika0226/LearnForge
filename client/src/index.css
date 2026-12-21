@@ -1,0 +1,169 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#f8f9fc] text-slate-900 dark:bg-slate-950 dark:text-slate-100;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-brand-700 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2 dark:focus:ring-offset-slate-900;
+  }
+  .btn-emerald {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-emerald-700 disabled:opacity-50;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-50 hover:border-slate-300 disabled:opacity-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-rose-600 px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-rose-700 disabled:opacity-50;
+  }
+  .card {
+    @apply rounded-2xl border border-slate-200/80 bg-white p-5 shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:border-slate-800 dark:bg-slate-900;
+  }
+  .stat-card {
+    @apply rounded-2xl border border-slate-200/80 bg-white px-5 py-4 shadow-[0_1px_2px_rgba(15,23,42,0.03)] dark:border-slate-800 dark:bg-slate-900;
+  }
+  .input {
+    @apply block w-full rounded-lg border border-slate-200 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 transition focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/15 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100;
+  }
+  .label {
+    @apply block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+}
+
+/* 3D Floating Books Illustration — LearnForge Hero */
+.lf-books-scene {
+  perspective: 1150px;
+  perspective-origin: 50% 42%;
+}
+
+.lf-books-stage {
+  transform-style: preserve-3d;
+}
+
+.lf-book-wrap {
+  position: absolute;
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.lf-book-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lf-books-scene:hover .lf-book-3d {
+  filter: brightness(1.03);
+}
+
+/* Subtle horizontal page-edge lines for realistic paper block */
+.lf-page-edges {
+  background-color: #fbf7ee;
+  background-image: repeating-linear-gradient(
+    to right,
+    rgba(148, 130, 105, 0.22) 0px,
+    rgba(148, 130, 105, 0.22) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+.lf-page-edges-h {
+  background-color: #f6f0e2;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(148, 130, 105, 0.24) 0px,
+    rgba(148, 130, 105, 0.24) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+@keyframes lf-float-a {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotateX(0deg);
+  }
+  50% {
+    transform: translate3d(0, -11px, 6px) rotateX(1.6deg);
+  }
+}
+
+@keyframes lf-float-b {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotateZ(0deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 8px) rotateZ(-1.1deg);
+  }
+}
+
+@keyframes lf-float-c {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0) rotateY(0deg);
+  }
+  50% {
+    transform: translate3d(0, -9px, 10px) rotateY(2deg);
+  }
+}
+
+@keyframes lf-float-d {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -12px, 5px);
+  }
+}
+
+@keyframes lf-twinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.88) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12) rotate(12deg);
+  }
+}
+
+@keyframes lf-shadow-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.3;
+  }
+  50% {
+    transform: scale(0.91);
+    opacity: 0.19;
+  }
+}
+
+.lf-anim-float-a { animation: lf-float-a 5.6s ease-in-out infinite; }
+.lf-anim-float-b { animation: lf-float-b 6.4s ease-in-out -1.4s infinite; }
+.lf-anim-float-c { animation: lf-float-c 5.2s ease-in-out -2.6s infinite; }
+.lf-anim-float-d { animation: lf-float-d 6.8s ease-in-out -0.8s infinite; }
+.lf-anim-twinkle { animation: lf-twinkle 3.8s ease-in-out infinite; }
+.lf-anim-twinkle-delay { animation: lf-twinkle 4.4s ease-in-out -1.7s infinite; }
+.lf-anim-shadow { animation: lf-shadow-pulse 5.6s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .lf-anim-float-a,
+  .lf-anim-float-b,
+  .lf-anim-float-c,
+  .lf-anim-float-d,
+  .lf-anim-twinkle,
+  .lf-anim-twinkle-delay,
+  .lf-anim-shadow {
+    animation: none !important;
+  }
+  .lf-book-3d {
+    transition: none !important;
+  }
+}
