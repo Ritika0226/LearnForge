@@ -1,47 +1,69 @@
 # LearnForge – AI-Powered Learning Management & Assessment Platform
 
-LearnForge is a full-stack Learning Management System (LMS) and assessment platform built using **React, TypeScript, Express.js, and MySQL 8.0**.
-It enables instructors to upload PDF and DOCX study materials, generate AI-powered quiz questions, review and approve questions with verified source references, and publish timed or practice assessments for students.
-The platform combines **AI-assisted learning, source-grounded question generation, secure document handling, automated assessments, student analytics, and role-based access control** in one integrated application.
-
 <p align="center">
   <strong>AI-Powered Learning • Verified Questions • Smarter Assessments</strong>
 </p>
 
+<p align="center">
+  A full-stack Learning Management System that combines AI-assisted question generation, source-grounded assessments, interactive learning, and performance analytics.
+</p>
+
 ---
+
+## Overview
+
+LearnForge is a full-stack Learning Management System (LMS) and assessment platform built using **React, TypeScript, Express.js, and MySQL 8.0**.
+
+It enables instructors to create and manage courses, upload educational materials, generate AI-powered assessment questions, review questions against their original source content, and publish timed or practice-based quizzes.
+
+Students can discover courses, enroll, access study materials, attempt assessments, track learning progress, and use AI-powered study assistance.
+
+The platform integrates AI-assisted learning, document processing, source-grounded question generation, automated assessment workflows, student analytics, and role-based access control into one application.
 
 ## Demo & Project Links
-- **Demo Video:** https://github.com/user-attachments/assets/87030eb6-9395-43db-b56a-aad74f69191f
-- **Screenshots:**
-<img width="1877" height="850" alt="Screenshot 2026-12-21 231831" src="https://github.com/user-attachments/assets/b4a18d85-549e-4a3a-9acc-65e4908bb0c1" />
-<img width="1900" height="822" alt="Screenshot 2026-12-21 235954" src="https://github.com/user-attachments/assets/977ee10a-1fa6-404e-94d2-82eb670e3c60" />
 
+- **Demo Video:** [Watch LearnForge Demo](https://github.com/user-attachments/assets/87030eb6-9395-43db-b56a-aad74f69191f)
 
-<img width="1881" height="772" alt="Screenshot 2026-12-22 000055" src="https://github.com/user-attachments/assets/37b055c6-b744-48b7-b04e-5384321ee30d" />
+## Application Screenshots
 
-<img width="1885" height="765" alt="Screenshot 2026-12-22 000653" src="https://github.com/user-attachments/assets/b1677596-4661-4cfb-b3e9-193fb3464fd5" />
-<img width="1890" height="848" alt="Screenshot 2026-12-22 000738" src="https://github.com/user-attachments/assets/80fa9915-7e90-4ac0-9ee2-8704be43df6a" />
-<img width="1896" height="757" alt="Screenshot 2026-12-22 000029" src="https://github.com/user-attachments/assets/00f4ebf8-07f1-4381-af36-c536f59eb8cd" />
-<img width="1905" height="616" alt="Screenshot 2026-12-22 000721" src="https://github.com/user-attachments/assets/42360b9c-3d88-4434-bd00-01b611b1528b" />
+### 1. Landing Page & Authentication
 
+<img width="1877" alt="LearnForge Landing Page" src="https://github.com/user-attachments/assets/b4a18d85-549e-4a3a-9acc-65e4908bb0c1" />
 
+### 2. Instructor & Course Management
+
+<img width="1900" alt="Instructor Dashboard" src="https://github.com/user-attachments/assets/977ee10a-1fa6-404e-94d2-82eb670e3c60" />
+
+<img width="1881" alt="Course Management" src="https://github.com/user-attachments/assets/37b055c6-b744-48b7-b04e-5384321ee30d" />
+
+### 3. AI Question Generation & Review
+
+<img width="1885" alt="AI Question Generation" src="https://github.com/user-attachments/assets/b1677596-4661-4cfb-b3e9-193fb3464fd5" />
+
+<img width="1890" alt="Question Review" src="https://github.com/user-attachments/assets/80fa9915-7e90-4ac0-9ee2-8704be43df6a" />
+
+### 4. Student Learning Experience
+
+<img width="1896" alt="Student Dashboard" src="https://github.com/user-attachments/assets/00f4ebf8-07f1-4381-af36-c536f59eb8cd" />
+
+<img width="1905" alt="Student Assessment" src="https://github.com/user-attachments/assets/42360b9c-3d88-4434-bd00-01b611b1528b" />
 
 ---
 
-## 1. Key Features
+## Key Features
 
 ### Instructor Dashboard
 
-- **Course Management:** Create, edit, delete, and publish/unpublish courses.
+- **Course Management:** Create, edit, delete, and publish or unpublish courses.
 - **Study Material Upload:** Upload PDF and DOCX files with file-type, MIME-type, and magic-byte validation.
 - **Document Management:** Download, rename, reorder, and delete uploaded materials.
-- **AI Quiz Generation:** Generate 5–20 draft questions from uploaded course materials.
-- **Configurable Generation:** Select difficulty levels, question types, and optional topic hints.
-- **Source-Verified Questions:** Display original source quotes alongside generated questions.
+- **AI Quiz Generation:** Generate 5–20 draft questions using uploaded educational materials.
+- **Configurable Generation:** Select difficulty, question type, and optional topic hints.
+- **Source-Verified Questions:** Display original document quotes alongside generated questions.
 - **Question Review:** Edit, approve, reject, regenerate, or delete individual questions.
 - **Bulk Approval:** Approve or reject multiple questions using database transactions.
-- **Manual Questions:** Create MCQ, True/False, and Multi-Select questions.
-- **Quiz Publishing:** Configure exam duration, passing score, attempts, question shuffling, and option shuffling.
+- **Manual Question Creation:** Create MCQ, True/False, and Multi-Select questions.
+- **Quiz Publishing:** Configure exam duration, passing score, attempts, and question/option shuffling.
 - **Course Analytics:** Monitor average scores, median scores, pass rates, completion rates, and student rankings.
 - **Performance Charts:** Visualize score distributions, daily attempts, and frequently missed questions.
 - **Student Roster:** View enrolled students and export enrollment data as CSV.
@@ -58,12 +80,12 @@ The platform combines **AI-assisted learning, source-grounded question generatio
 - **Timed Examinations:** Attempt server-controlled exams with countdown timers and automatic submission.
 - **Practice Quizzes:** Practice without attempt restrictions and receive immediate feedback.
 - **Question Navigation:** Track answered, flagged, and current questions.
-- **Automatic Answer Saving:** Save selected answers during an active examination.
+- **Automatic Answer Saving:** Save selected answers during active examinations.
 - **Results & History:** View previous attempts, scores, and performance summaries.
 - **Mistake Review:** Revisit incorrectly answered questions.
 - **Bookmarks:** Save important questions for future revision.
-- **AI Study Chat:** Ask questions using course-specific study materials.
-- **Flashcard Learning:** Study approved flashcards and track known or needs-review status.
+- **AI Study Chat:** Ask course-related questions using uploaded study materials.
+- **Flashcard Learning:** Study approved flashcards and track learning status.
 - **Completion Certificates:** Download A4 landscape PDF certificates after meeting course completion requirements.
 
 ### Admin Dashboard
@@ -71,64 +93,80 @@ The platform combines **AI-assisted learning, source-grounded question generatio
 - **User Management:** Search users and manage their accounts.
 - **Role Management:** Assign ADMIN, INSTRUCTOR, and STUDENT roles.
 - **Account Control:** Activate or deactivate user accounts.
-- **Course Oversight:** Monitor all courses, instructors, materials, and enrollments.
-- **Audit Logs:** Review the latest 200 recorded system activities.
+- **Course Oversight:** Monitor courses, instructors, materials, and enrollments.
+- **Audit Logs:** Review recorded system activities.
 
 ---
 
-## 2. AI Integration & Intelligent Guardrails
+## AI Integration & RAG-Based Learning
 
-LearnForge uses an AI pipeline designed to generate questions grounded in uploaded educational materials rather than relying on unrestricted model responses.
+LearnForge integrates AI into its assessment generation and student learning workflows.
+
+The platform uses a combination of document chunking, keyword-based retrieval, AI generation, source verification, and quality-control mechanisms.
 
 ### AI Providers
 
-| Provider | Description |
+| Provider | Purpose |
 |---|---|
-| GroqAIProvider | Generates questions and learning content using the Groq Chat Completions API. |
-| MockAIProvider | Provides deterministic local AI responses for testing and offline demonstrations. |
+| GroqAIProvider | Generates questions and learning content through Groq Chat Completions API. |
+| MockAIProvider | Provides deterministic AI responses for local testing and demonstrations. |
 
-The AI provider is implemented through a common `AIProvider` interface, allowing different providers to use the same validation and processing pipeline.
+Both providers implement a common `AIProvider` interface, allowing the application to switch AI providers without changing the overall generation pipeline.
 
-### AI Quiz Generation Workflow
+### AI Question Generation Workflow
 
 ```mermaid
 flowchart TD
-    A["Upload PDF / DOCX"] --> B["Validate File"]
+    A["Upload PDF / DOCX"] --> B["File Validation"]
     B --> C["Extract Document Text"]
     C --> D["Prompt Injection Scan"]
-    D --> E["Split Text into Chunks"]
+    D --> E["Text Chunking"]
     E --> F["AI Question Generation"]
     F --> G["Zod Schema Validation"]
     G --> H["Source Quote Verification"]
     H --> I["Quality Filtering"]
     I --> J["Duplicate Detection"]
     J --> K["AI Verification"]
-    K --> L["Save as PENDING"]
+    K --> L["Save as Pending"]
     L --> M["Instructor Review"]
     M --> N["Approve Questions"]
     N --> O["Publish Quiz"]
 ```
+
+### RAG-Based AI Study Chat
+
+LearnForge implements lightweight, keyword-based Retrieval-Augmented Generation for its AI Study Chat.
+
+**How it works:**
+
+1. **Document Chunking:** Uploaded PDF and DOCX content is divided into overlapping text chunks.
+2. **Database Indexing:** Chunks are stored in MySQL's `material_chunks` table with a FULLTEXT index.
+3. **Keyword Retrieval:** Student queries are matched against document content using MySQL `MATCH(content) AGAINST (? IN NATURAL LANGUAGE MODE)`.
+4. **Context Retrieval:** The top five relevant chunks are retrieved. If no match is found, the system uses a fallback selection of course chunks.
+5. **Context-Augmented Generation:** Retrieved passages are passed to the Groq LLM or Mock AI provider inside document-content delimiters.
+6. **Source Referencing:** The model is instructed to return supporting chunk IDs with its response.
+7. **Context-Aware Responses:** Questions not supported by the available course material receive an appropriate fallback response.
 
 ### Implemented AI Guardrails
 
 | Guardrail | Purpose |
 |---|---|
 | Document Isolation | Treats uploaded document content as untrusted input. |
-| Prompt Injection Detection | Detects suspicious instruction patterns in extracted document text. |
+| Prompt Injection Detection | Detects suspicious instruction patterns in extracted text. |
 | Input Neutralization | Replaces detected suspicious lines with neutralized placeholders. |
-| Chunk-Based Processing | Splits documents into overlapping chunks for contextual processing. |
-| Zod Validation | Validates generated question structures, options, and answer indexes. |
-| Source Quote Verification | Checks generated source quotes against their referenced document chunks. |
-| Quality Filtering | Rejects certain invalid or inappropriate generated outputs. |
+| Chunk-Based Processing | Splits documents into manageable overlapping chunks. |
+| Zod Validation | Validates generated questions, options, and answer indexes. |
+| Source Quote Verification | Checks generated source quotes against document chunks. |
+| Quality Filtering | Rejects invalid or inappropriate generated outputs. |
 | Duplicate Detection | Removes near-duplicate questions using Jaccard similarity. |
-| AI Verification | Performs an additional answerability and uniqueness check. |
-| Human Approval | Keeps generated questions pending until an instructor reviews them. |
+| AI Verification | Performs additional answerability and uniqueness checks. |
+| Human Approval | Keeps generated questions pending until instructor approval. |
 
-**Important:** AI-generated questions are never automatically published. Instructor approval is required before they can be included in a published quiz.
+**Important:** AI-generated questions are not automatically published. Instructors must review and approve them before they become available in assessments. Retrieval and verification reduce unsupported outputs but do not guarantee complete factual accuracy.
 
 ---
 
-## 3. Technology Stack
+## Technology Stack
 
 | Layer | Technologies |
 |---|---|
@@ -152,9 +190,9 @@ flowchart TD
 
 ---
 
-## 4. System Architecture
+## System Architecture
 
-LearnForge follows a client-server architecture with a separate React frontend and Express backend.
+LearnForge follows a client-server architecture with separate React frontend and Express backend applications.
 
 ```mermaid
 flowchart LR
@@ -207,7 +245,7 @@ flowchart LR
 
 ---
 
-## 5. Project Structure
+## Project Structure
 
 ```text
 LMS_System/
@@ -278,11 +316,9 @@ LMS_System/
 
 ---
 
-## 6. Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
-
-Install the following before running the project:
 
 - Node.js 20 or newer
 - npm
@@ -290,16 +326,16 @@ Install the following before running the project:
 - Git
 - Groq API key (optional when using MockAIProvider)
 
-### Step 1: Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 cd LMS_System
 ```
 
-### Step 2: Create MySQL Databases
+### 2. Create MySQL Databases
 
-Open MySQL Workbench or your MySQL terminal and execute:
+Execute the following SQL commands in MySQL Workbench or your MySQL terminal:
 
 ```sql
 CREATE DATABASE IF NOT EXISTS lms_platform
@@ -322,9 +358,9 @@ TO 'lms_app'@'localhost';
 FLUSH PRIVILEGES;
 ```
 
-### Step 3: Configure Environment Variables
+### 3. Configure Environment Variables
 
-Create a `.env` file in the repository root by copying the example:
+Create your `.env` file in the repository root.
 
 **Windows PowerShell:**
 
@@ -340,27 +376,27 @@ cp .env.example .env
 
 Update the database credentials and JWT secret.
 
-For local development, `MOCK_AI=true` allows you to run the platform without a Groq API key.
+For local development, `MOCK_AI=true` allows the application to run without a Groq API key.
 
-### Step 4: Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### Step 5: Run Database Migrations
+### 5. Run Database Migrations
 
 ```bash
 npm run db:migrate
 ```
 
-### Step 6: Seed Demo Data
+### 6. Seed Demo Data
 
 ```bash
 npm run seed
 ```
 
-### Step 7: Start the Application
+### 7. Start the Application
 
 ```bash
 npm run dev
@@ -374,9 +410,7 @@ The application will be available at:
 | Backend API | http://localhost:4000 |
 | API Health Check | http://localhost:4000/api/health |
 
-### Step 8: Verify the Project
-
-Run the following commands:
+### 8. Verify the Project
 
 ```bash
 npm run typecheck
@@ -386,7 +420,7 @@ npm run build
 
 ---
 
-## 7. Environment Variables
+## Environment Variables
 
 Configure the following variables in your `.env` file.
 
@@ -405,18 +439,18 @@ Configure the following variables in your `.env` file.
 | JWT_EXPIRES_IN | JWT expiration | 7d |
 | BCRYPT_ROUNDS | Password hashing cost | 12 |
 | MOCK_AI | Enable local mock AI | true in example |
-| GROQ_API_KEY | Groq API key | Not required with Mock AI |
+| GROQ_API_KEY | Groq API key | Optional with Mock AI |
 | GROQ_MODEL | Groq model identifier | openai/gpt-oss-120b |
 | AI_VERIFIER_ENABLED | Enable secondary verification | true |
 | UPLOAD_DIR | Uploaded document storage path | ./storage/uploads |
 | MAX_UPLOAD_SIZE_MB | Maximum upload size | 10 |
 | VITE_API_URL | Frontend API base URL | /api |
 
-**Security:** Never commit real database passwords, JWT secrets, or API keys to GitHub.
+**Security:** Never commit actual database passwords, JWT secrets, or API keys to GitHub.
 
 ---
 
-## 8. Demo Accounts
+## Demo Accounts
 
 The following accounts are created by running `npm run seed`.
 
@@ -427,11 +461,11 @@ The following accounts are created by running `npm run seed`.
 | Student | Ritika Chaurasiya | ritika@lms.demo | Student123! |
 | Student | Rohan Verma | rohan@lms.demo | Student123! |
 
-> These are local demo credentials for seeded development environments. Do not reuse them in a publicly accessible production deployment.
+> These credentials are intended only for local seeded development environments. Do not reuse them in publicly accessible production deployments.
 
 ---
 
-## 9. Important Technical Decisions
+## Important Technical Decisions
 
 | Technical Decision | Reason |
 |---|---|
@@ -439,24 +473,24 @@ The following accounts are created by running `npm run seed`.
 | MySQL 8.0 | Supports transactions, FULLTEXT search, window functions, and relational constraints. |
 | Plain SQL Migrations | Provides direct control over database schema and queries. |
 | HTTP-only JWT Cookies | Helps protect authentication tokens from direct JavaScript access. |
-| Zod Validation | Ensures incoming requests and AI-generated outputs follow expected schemas. |
-| AI Provider Abstraction | Makes it possible to switch between Groq and mock providers. |
+| Zod Validation | Ensures requests and AI-generated outputs follow expected schemas. |
+| AI Provider Abstraction | Supports switching between Groq and mock providers. |
 | Chunk-Based AI Processing | Keeps document context manageable during generation. |
-| Human-in-the-Loop Review | Ensures instructors approve generated educational content. |
-| Server-Side Exam Timing | Prevents the client clock from being the authority for exam deadlines. |
-| Seeded Question Shuffling | Maintains consistent question order during an individual attempt. |
+| Human-in-the-Loop Review | Ensures instructors approve AI-generated educational content. |
+| Server-Side Exam Timing | Prevents the client clock from being authoritative for exam deadlines. |
+| Seeded Question Shuffling | Maintains consistent question ordering during an individual attempt. |
 | Database Transactions | Protects sensitive operations such as question approval and exam submission. |
 | UUID File Naming | Reduces filename collisions and helps prevent path traversal. |
 
 ---
 
-## 10. Testing
+## Testing
 
 LearnForge uses Vitest and React Testing Library.
 
 ### Backend Tests
 
-The server test suite covers:
+The backend test suite covers:
 
 - Question scoring and PRNG logic.
 - File validation.
@@ -464,7 +498,7 @@ The server test suite covers:
 
 ### Frontend Tests
 
-The client test suite covers shared UI components.
+The frontend test suite covers shared UI components.
 
 Run the test suites separately:
 
@@ -473,7 +507,7 @@ npm run test:server
 npm run test:client
 ```
 
-Current documented test coverage:
+### Documented Test Coverage
 
 | Test Suite | Test Files | Tests |
 |---|---:|---:|
@@ -483,7 +517,7 @@ Current documented test coverage:
 
 ---
 
-## 11. Security Features
+## Security Features
 
 - JWT authentication with HTTP-only cookies.
 - Password hashing using bcryptjs.
@@ -492,7 +526,7 @@ Current documented test coverage:
 - CORS configuration and origin checks.
 - Security headers through Helmet.
 - Rate limiting on authentication, AI, chat, and general API routes.
-- File extension, MIME type, and magic-byte validation.
+- File extension, MIME-type, and magic-byte validation.
 - Authorized document download endpoints.
 - Parameterized SQL queries.
 - Prompt-injection detection and neutralization.
@@ -501,20 +535,18 @@ Current documented test coverage:
 
 ---
 
-## 12. Known Limitations
-
-The current implementation has the following limitations:
+## Known Limitations
 
 - Scanned PDFs are not supported because OCR is not implemented.
 - Legacy `.doc` files must be converted to `.docx` or `.pdf`.
-- Uploaded documents use local disk storage rather than cloud object storage.
+- Uploaded documents currently use local disk storage rather than cloud object storage.
 - AI Study Chat uses MySQL FULLTEXT retrieval instead of vector embeddings.
 - Rate limiting is stored in application memory.
-- Automated testing does not yet include full end-to-end browser tests or live MySQL integration tests.
+- Automated testing does not yet include complete browser-based end-to-end tests or live MySQL integration tests.
 - Some backend endpoints do not yet have dedicated frontend screens.
 - Certain flashcard ownership and quiz answer-membership checks require additional server-side validation.
 
-### Future Improvements
+## Future Improvements
 
 - Integrate cloud object storage such as Amazon S3.
 - Add malware scanning for uploaded documents.
@@ -527,13 +559,13 @@ The current implementation has the following limitations:
 - Add complete password reset and email delivery workflows.
 - Build a question bank management interface.
 - Add drag-and-drop material reordering.
-- Add a publicly accessible live demo.
+- Deploy a publicly accessible live demo.
 
 ---
 
-## 13. User Experience & Interface
+## User Experience & Interface
 
-LearnForge also focuses on a clean and interactive learning experience.
+LearnForge focuses on providing a clean, interactive, and accessible learning experience.
 
 - Geometric LearnForge branding.
 - CSS-based 3D floating books on the landing page.
@@ -547,23 +579,21 @@ LearnForge also focuses on a clean and interactive learning experience.
 
 ---
 
-## 14. Project Highlights
+## Project Highlights
 
-What makes LearnForge different from a basic LMS?
+What makes LearnForge different from a traditional LMS?
 
-1. **Source-Grounded AI Assessments:** Generated questions include verified source quotes from uploaded learning materials.
-2. **AI Guardrails:** The generation pipeline includes prompt-injection scanning, schema validation, source verification, quality checks, and duplicate detection.
-3. **Human Approval Workflow:** Instructors remain responsible for reviewing AI-generated educational content.
-4. **Smart Examination System:** Server-authoritative timing, autosaving, automatic submission, and question navigation.
+1. **Source-Grounded AI Assessments:** Generated questions include supporting source quotes from uploaded learning materials.
+2. **AI Guardrails:** Prompt-injection scanning, schema validation, source verification, quality checks, and duplicate detection help improve generated content.
+3. **Human-in-the-Loop Workflow:** Instructors review and approve AI-generated questions before publishing.
+4. **Smart Examination System:** Server-authoritative timing, automatic answer saving, automatic submission, and question navigation.
 5. **Personalized Learning:** Students can revisit mistakes, bookmark questions, use flashcards, and interact with course-grounded AI chat.
-6. **Performance Analytics:** Instructors can evaluate learning outcomes using course-level statistics and visual reports.
-
----
-
+6. **Performance Analytics:** Instructors can evaluate learning outcomes through course-level statistics and visual reports.
 
 ---
 
 <p align="center">
-  <strong>LearnForge</strong><br/>
+  <strong>LearnForge</strong>
+  <br />
   Learn Smarter. Practice Better. Grow Further.
 </p>
